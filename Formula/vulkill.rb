@@ -5,7 +5,6 @@
 class Vulkill < Formula
   desc "Server-backed security scanner CLI with gzip + 3-way parallel batching"
   homepage "https://vulkill.com/cli/"
-  version "1.2.0"
   license :cannot_represent
 
   on_macos do
