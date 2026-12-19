@@ -10,20 +10,20 @@ class Vulkill < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://vulkill.com/downloads/cli/v1.2.0/vulkill-1.2.0-darwin-arm64.tar.gz"
+      url "https://github.com/dytredline/vulkill-cli/releases/download/v1.2.0/vulkill-1.2.0-darwin-arm64.tar.gz"
       sha256 "ad79b740d805bc36090643fa02e2569116fd4ab3cd3457e445cd01e3e3d459e9"
     else
-      url "https://vulkill.com/downloads/cli/v1.2.0/vulkill-1.2.0-darwin-amd64.tar.gz"
+      url "https://github.com/dytredline/vulkill-cli/releases/download/v1.2.0/vulkill-1.2.0-darwin-amd64.tar.gz"
       sha256 "2c27922b963abffe9d466136737bc54a5367b7e2b249ff87735cd133d76ba560"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://vulkill.com/downloads/cli/v1.2.0/vulkill-1.2.0-linux-arm64.tar.gz"
+      url "https://github.com/dytredline/vulkill-cli/releases/download/v1.2.0/vulkill-1.2.0-linux-arm64.tar.gz"
       sha256 "f3c962f882045494723732873d4bae044d0003c920831e5fc7872e6a9b2a0b22"
     else
-      url "https://vulkill.com/downloads/cli/v1.2.0/vulkill-1.2.0-linux-amd64.tar.gz"
+      url "https://github.com/dytredline/vulkill-cli/releases/download/v1.2.0/vulkill-1.2.0-linux-amd64.tar.gz"
       sha256 "04d1e378c7c9a6cdfac8f375d46a4afb5a320e6c8b84333d9e0fb68e29ebb7dc"
     end
   end
