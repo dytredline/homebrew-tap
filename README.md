@@ -3,8 +3,7 @@
 Install VulKill CLI `1.2.0` on macOS (Apple Silicon & Intel) or Linux (ARM64 & x86_64):
 
 ```bash
-brew tap dytredline/tap
-brew install vulkill
+brew install dytredline/tap/vulkill
 vulkill --json version
 ```
 
